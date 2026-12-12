@@ -11,7 +11,8 @@
 <div align="center">
 
 ```bash
-┌──(gdthehacker㉿india)-[~]└─$ whoami --verbose
+┌──(gdthehacker㉿india)-[~]
+└─$ whoami --verbose
 ```
 
 </div>
